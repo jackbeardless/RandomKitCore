@@ -1,0 +1,16 @@
+com\jack\randomKitsCore\scheduler\SchedulerAdapter.class
+com\jack\randomKitsCore\database\DatabaseManager.class
+com\jack\randomKitsCore\core\BootstrapManager.class
+com\jack\randomKitsCore\database\MigrationRunner.class
+com\jack\randomKitsCore\scheduler\FoliaSchedulerAdapter.class
+com\jack\randomKitsCore\scheduler\BukkitSchedulerAdapter.class
+com\jack\randomKitsCore\util\ItemBuilder.class
+com\jack\randomKitsCore\util\PdcUtil.class
+com\jack\randomKitsCore\database\QueryExecutor$RowMapper.class
+com\jack\randomKitsCore\scheduler\SchedulerAdapter$TaskHandle.class
+com\jack\randomKitsCore\util\TimeUtil.class
+com\jack\randomKitsCore\RandomKitsCore.class
+com\jack\randomKitsCore\util\WeightedRandom.class
+com\jack\randomKitsCore\core\ServiceLocator.class
+com\jack\randomKitsCore\database\QueryExecutor.class
+com\jack\randomKitsCore\core\PluginConfig.class
