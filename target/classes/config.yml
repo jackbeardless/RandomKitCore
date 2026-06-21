@@ -1,0 +1,65 @@
+# RandomKitsCore Configuration
+
+database:
+  host: localhost
+  port: 3306
+  database: randomkits
+  username: rk_user
+  password: "changeme"
+  pool:
+    maximum-pool-size: 20
+    minimum-idle: 5
+    connection-timeout: 30000
+    idle-timeout: 600000
+    max-lifetime: 1800000
+
+arena:
+  world: "world"
+  pvp-enabled: true
+  # Spawn points are defined as a list of "x,y,z,yaw,pitch"
+  # Leave empty to use world spawn
+  spawn-points: []
+
+respawn:
+  delay-ticks: 0
+
+economy:
+  starting-balance: 0.0
+  kill-reward: 1.0
+
+leveling:
+  base-xp: 500
+  multiplier: 1.15
+  max-level: 100
+  max-prestige: 10
+  kill-xp: 100
+  crate-open-xp: 25
+
+kill-streaks:
+  milestones:
+    5:
+      bonus: 2.0
+      announce-radius: 50
+    10:
+      bonus: 5.0
+      announce-radius: -1  # -1 = server-wide
+    15:
+      bonus: 10.0
+      announce-radius: -1
+    25:
+      bonus: 25.0
+      announce-radius: -1
+
+cache:
+  player-ttl-seconds: 300
+  leaderboard-ttl-seconds: 60
+
+performance:
+  async-db-threads: 4
+  dirty-write-interval-ticks: 200
+
+auction-house:
+  max-active-listings-per-player: 10
+  listing-fee-percent: 5.0
+  default-duration-hours: 24
+  max-duration-hours: 72

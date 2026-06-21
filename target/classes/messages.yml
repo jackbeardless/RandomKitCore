@@ -1,0 +1,57 @@
+# RandomKitsCore Messages (MiniMessage format)
+# Reference: https://docs.advntr.dev/minimessage/format.html
+
+prefix: "<dark_gray>[<gold>RK</gold>]</dark_gray> "
+
+# Economy
+balance-self: "<yellow>Your balance: <gold>$<balance></gold></yellow>"
+balance-other: "<yellow><player>'s balance: <gold>$<balance></gold></yellow>"
+insufficient-funds: "<red>You don't have enough money. Need <gold>$<amount></gold>.</red>"
+
+# Kill / Combat
+kill-reward: "<green>+<gold>$<amount></gold> <gray>(kill)</gray></green>"
+kill-streak-milestone: "<gold><bold><player></bold> is on a <streak> kill streak!</gold>"
+kill-streak-bonus: "<green>Streak bonus: <gold>+$<amount></gold></green>"
+kill-streak-ended: "<gray>Your kill streak of <white><streak></white> has ended.</gray>"
+
+# Kits
+kit-assigned: "<gray>Kit assigned: <rarity_color><kit_name></rarity_color></gray>"
+kit-reroll-cooldown: "<red>Kit reroll on cooldown: <white><time></white></red>"
+
+# Power Items
+power-item-cooldown: "<red>Power item on cooldown: <white><time></white></red>"
+power-item-activated: "<green>Activated <white><name></white>!</green>"
+
+# Level / Prestige
+level-up: "<gold><bold>Level Up!</bold></gold> <yellow>You are now level <white><level></white>!</yellow>"
+prestige-success: "<light_purple><bold>PRESTIGE!</bold></light_purple> <purple>You are now Prestige <white><prestige></white>!</purple>"
+prestige-not-eligible: "<red>You must be level 100 to prestige.</red>"
+prestige-max: "<red>You have already reached maximum prestige.</red>"
+xp-gained: "<dark_aqua>+<aqua><xp> XP</aqua></dark_aqua>"
+
+# Crates
+crate-empty: "<red>You don't have any crates of that type.</red>"
+crate-reward: "<yellow>You won: <white><reward></white>!</yellow>"
+crate-opened: "<green>Opened a <white><crate></white> crate!</green>"
+
+# Auction House
+auction-listed: "<green>Listed <white><item></white> for <gold>$<price></gold>.</green>"
+auction-bid-placed: "<green>Bid of <gold>$<amount></gold> placed on <white><item></white>.</green>"
+auction-bought: "<green>You bought <white><item></white> for <gold>$<amount></gold>.</green>"
+auction-sold: "<green>Your <white><item></white> sold for <gold>$<amount></gold>.</green>"
+auction-expired: "<gray>Your listing for <white><item></white> has expired and been returned.</gray>"
+auction-cancelled: "<yellow>Listing cancelled. Item returned.</yellow>"
+auction-outbid: "<red>You were outbid on <white><item></white>!</red>"
+auction-no-permission-cancel: "<red>You can't cancel a listing with active bids.</red>"
+auction-max-listings: "<red>You have reached the maximum number of active listings (<max>).</red>"
+
+# General
+no-permission: "<red>You don't have permission to do that.</red>"
+player-not-found: "<red>Player '<white><player></white>' not found.</red>"
+cooldown-active: "<red>This is on cooldown for <white><time></white>.</red>"
+reload-success: "<green>Configuration reloaded successfully.</green>"
+
+# Admin
+admin-give-crate: "<green>Gave <white><amount>x <crate></white> to <white><player></white>.</green>"
+admin-set-balance: "<green>Set <white><player></white>'s balance to <gold>$<amount></gold>.</green>"
+admin-set-level: "<green>Set <white><player></white>'s level to <white><level></white>.</green>"

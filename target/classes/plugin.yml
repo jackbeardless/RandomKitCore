@@ -1,0 +1,44 @@
+name: RandomKitsCore
+version: '1.0-SNAPSHOT'
+main: com.jack.randomKitsCore.RandomKitsCore
+api-version: '1.21'
+description: Single-arena PvP plugin with random kits, power items, crates, and economy.
+author: jack
+
+commands:
+  kit:
+    description: View your assigned kit or open the kit selector
+    usage: /kit
+    permission: randomkitscore.use
+  bal:
+    description: Check your balance
+    usage: /bal [player]
+    permission: randomkitscore.use
+  stats:
+    description: View your stats profile
+    usage: /stats [player]
+    permission: randomkitscore.use
+  crate:
+    description: Open your crate inventory
+    usage: /crate
+    permission: randomkitscore.use
+  ah:
+    description: Open the auction house
+    usage: /ah
+    permission: randomkitscore.use
+  prestige:
+    description: Prestige when at max level
+    usage: /prestige
+    permission: randomkitscore.use
+  rk:
+    description: RandomKitsCore admin commands
+    usage: /rk <reload|givecrate|setbal|setlevel|arena>
+    permission: randomkitscore.admin
+
+permissions:
+  randomkitscore.use:
+    description: Access to standard player commands
+    default: true
+  randomkitscore.admin:
+    description: Access to admin commands
+    default: op
